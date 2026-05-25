@@ -2,7 +2,7 @@
 
   **Last updated**: 2026-05-25
 
-  Stolim is operated by [Your Cyprus LTD legal name], a private limited
+  Stolim is operated by Krava IT Services LTD, a private limited
   company registered in Cyprus ("Stolim", "we", "us").
 
   By using Stolim, you agree to the following terms. These terms apply
